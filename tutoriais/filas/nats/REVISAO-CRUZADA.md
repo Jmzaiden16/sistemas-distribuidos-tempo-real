@@ -34,3 +34,17 @@ ____________________________________________________
 **URL do comentário da revisão no Pull Request:** _______________________________
 
 **Observação:** não marcar itens antecipadamente. O professor solicita execução independente real e comentário na revisão do PR.
+
+## Resultado da revisão cruzada
+
+- **Revisor:** José Cleber
+- **GitHub:** @Josecleber
+- **Data:** 29/11/2026
+- **Pull Request:** https://github.com/joaoepj2/sistemas-distribuidos-tempo-real/pull/35
+- **Resultado:** APROVADO
+
+O revisor registrou a verificação da documentação e dos experimentos de Publish/Subscribe, JetStream e recuperação após falha.
+
+Segundo o parecer publicado, os testes realizados funcionaram conforme esperado e não foram identificados problemas que impeçam a reprodução do tutorial.
+
+A aprovação também foi registrada formalmente no GitHub.
